@@ -1,13 +1,12 @@
 User-Agent: *
 Disallow: /noscript.html
-Disallow: /images
-Disallow: /images/
-Disallow: /js
-Disallow: /js/
-Disallow: /pages
-Disallow: /pages/
-Disallow: /videos
-Disallow: /videos/
-Disallow: /noscript.html
+Disallow: /src/images
+Disallow: /src/images/
+Disallow: /src/js
+Disallow: /src/js/
+Disallow: /src/pages
+Disallow: /src/pages/
+Disallow: /src/videos
+Disallow: /src/videos/
 
 Sitemap: /sitemap.xml
