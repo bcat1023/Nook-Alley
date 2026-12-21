@@ -1,0 +1,21 @@
+:root {
+    --background-color: #221a28;
+    --secondary-color: #09121B;
+    --font-color: #F5A3E9;
+    --padding: 5em;
+}
+
+body {
+    font-family: "Zen Dots", sans-serif;
+    letter-spacing: 0.05em;
+    font-weight: normal;
+    background-color: var(--background-color);
+    color: var(--font-color);
+    margin: 0;
+}
+
+main {
+    margin-top: var(--padding);
+    margin-left: var(--padding);
+    margin-right: var(--padding);
+}

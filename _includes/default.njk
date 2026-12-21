@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<!-- NOTE: TO-DO, Add Aria-label's -->
+
+<head>
+    {% include "src/header.njk" %}
+</head>
+
+<body>
+    <!-- SEO -->
+    <div style="display: none;">
+        <h1> {{ title }} </h1>
+        <h2> {{ description }} </h2>
+    </div>
+    
+    <nav>
+        {% include "src/navbar.njk" %}
+    </nav>
+
+    <main>
+
+        {{ content | safe }}
+            
+    </main>
+    {% include "src/footer.njk" %}
+</body>
+
+</html>

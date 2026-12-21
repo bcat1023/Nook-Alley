@@ -1,0 +1,23 @@
+{
+  "name": "nook-alley",
+  "version": "1.0.0",
+  "description": "Nook Alley is my latest Personal Project Showcase (PPS). Being a successor to thedrowsy, my old pps, this site has encompassed all of my current projects and has became my new online alias.",
+  "homepage": "https://github.com/bcat1023/Nook-Alley#readme",
+  "bugs": {
+    "url": "https://github.com/bcat1023/Nook-Alley/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bcat1023/Nook-Alley.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "",
+  "scripts": {
+    "build": "npx @11ty/eleventy"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}
