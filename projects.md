@@ -105,8 +105,8 @@ layout: default.njk
     <div class="iMacContainer">
         <div class="iMac">
             <video autoplay playsinline muted loop class="projectShowcase" id="projectVideo">
-                <source id="projectVideoSrc0" src="/src/videos/webm/video0.webm" type="video/webm">
-                <source id="projectVideoSrc1" src="/src/videos/legacy/video0.mp4" type="video/mp4">
+                <source id="projectVideoSrc0" src="/src/videos/webm/default.webm" type="video/webm">
+                <source id="projectVideoSrc1" src="/src/videos/legacy/default.mp4" type="video/mp4">
             </video>
         </div>
     </div>

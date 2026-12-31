@@ -19,7 +19,7 @@
     height: 100%;
     object-fit: contain; 
     z-index: -9;
-    transform: translate(-50%, -65%)scale(0.95); /* Centers the video */
+    transform: translate(-50%, -65%)scale(0.94);
 }
 
 .projects {
@@ -121,5 +121,9 @@
     background-color: rgb(101, 65, 172);
     padding: 0.2em;
     border-radius: 3em;
-    display: inline-block;
+}
+
+.fa-star {
+    display: inline !important;
+    margin-left: 0.5rem !important;
 }
