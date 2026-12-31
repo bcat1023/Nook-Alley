@@ -1,3 +1,5 @@
+@import url(https://fonts.bunny.net/css?family=abeezee:400,400i|amiko:400,600,700);
+
 :root {
     --background-color: #09121B;
     --secondary-color: #221a28;
@@ -18,6 +20,11 @@ main {
     margin-top: var(--padding);
     margin-left: var(--padding);
     margin-right: var(--padding);
+}
+
+p {
+    font-family: 'ABeeZee', sans-serif;
+    font-family: 'Amiko', sans-serif;
 }
 
 .hidden {

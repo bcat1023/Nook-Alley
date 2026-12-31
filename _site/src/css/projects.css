@@ -1,5 +1,6 @@
 .flexContainer {
     display: flex;
+    gap: 1vw;
 }
 
 .iMac {
