@@ -36,18 +36,17 @@
     font-weight: 400;
     letter-spacing: 0.8px;
     font-weight: inherit;
-    line-height: 1;
+    
     margin-left: 1em;
     text-indent: 0;
 }
 
- h1 {
+h1 {
     font-weight: inherit;
     letter-spacing: inherit;
 }
 
- p {
-    line-height: 1;
+p {
     margin-left: 1em;
     text-indent: 0;
 }
@@ -70,7 +69,7 @@
 }
 
 .projectSelectorItem {
-    line-height: 0em;
+    line-height: 0.4;
     text-indent: 1em;
     position: relative;
     display: block;
@@ -98,14 +97,6 @@
     line-height: normal;
     margin-right: 1em;
     font-weight: 100 !important;
-}
-
-.projectRollupText h4 {
-    font-weight: 100 !important;
-}
-
-.projectRollup button {
-    border-radius: 0;
 }
 
 .projectSelectorItem:hover {

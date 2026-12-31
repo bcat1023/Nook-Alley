@@ -1,0 +1,10 @@
+.gitRef {
+    color: var(--font-color);
+    text-decoration: none;
+    transition: .5s;
+}
+
+.gitRef:hover {
+    color: #FFF2FF;
+    transition: .2s;
+}

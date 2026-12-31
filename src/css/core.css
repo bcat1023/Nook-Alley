@@ -30,3 +30,23 @@ p {
 .hidden {
     display: none;
 }
+
+
+button {
+    width: 30%;
+    padding: 1rem;
+    background-color: transparent;
+    color: var(--font-color);
+    border: 2px white solid;
+    border-radius: 2px;
+    transition: 0.3s cubic-bezier(0.82, 0.26, 0.93, 1.68);
+    margin-top: 13px;
+    z-index: 2147483649;
+}
+
+button:hover {
+    box-shadow: 6px 6px 0px 0px var(--font-color);
+    border-radius: 0px;
+    transform: translateX(-6px)translateY(-6px);
+    color: var(--font-color);
+}

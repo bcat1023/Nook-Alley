@@ -3,6 +3,7 @@ title: Nook Alley — Find Projects, Articles, Games & More.
 layout: default.njk
 ---
 
+<link rel="stylesheet" href="/src/css/home.css">
 <h1>Nook Alley</h1>
 <h2 style="display: none;" aria-hidden="true"></h2>
 <h3>Web Dev</h3>
