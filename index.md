@@ -9,8 +9,8 @@ layout: default.njk
 <h3>Web Dev</h3>
 </div>
 <div>
-    <p>Hi, i'm a web developer from California. I dabble in full stack development and love to make things
-    </p>
+    <p>I do photography, develop software(mostly using nodeJS, and other high-level languages), and have in interest and passion for homelabbing and network engineering
+I'm a full-stacks developer from California.</p>
 </div>
 <div>
     <span>

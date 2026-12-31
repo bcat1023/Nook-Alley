@@ -24,7 +24,7 @@ main {
 
 p {
     font-family: 'ABeeZee', sans-serif;
-    font-family: 'Amiko', sans-serif;
+    letter-spacing: normal;
 }
 
 .hidden {
