@@ -1,5 +1,5 @@
 ---
-title: Test title
+title: Nook Alley — Find Projects, Articles, Games & More.
 layout: default.njk
 ---
 
@@ -16,10 +16,6 @@ layout: default.njk
         <a class="gitRef" href="//github.com/bcat1023">
             <p><i class="fa-brands fa-github" aria-hidden="true"></i> Github</p>
         </a>
-        <div class="carbontext">Carbon Control monitored by Catchpoint
-            <span class="carbonbadge"><img class="badge" src="/images/webpagetest-carbon-control-badge-monitored.webp"
-                    loading="lazy" alt="Carbon Control by Catchpoint Badge"></span>
-        </div>
     </span>
 </div>
 </div>

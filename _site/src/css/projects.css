@@ -1,0 +1,125 @@
+.flexContainer {
+    display: flex;
+}
+
+.iMac {
+    position: relative;
+    width: 100%; /* Make the frame scale with the parent container */
+    aspect-ratio: 119 / 101; /* Maintain a 16:9 aspect ratio (typical for video) */
+    background-image: url('/src/images/iMac_Bezel_Resized.png'); /* Your transparent iMac frame image */
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.iMac video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain; 
+    z-index: -9;
+    transform: translate(-50%, -65%)scale(0.95); /* Centers the video */
+}
+
+.projects {
+    margin-left: 5em;
+    margin-right: 3em;
+    margin-top: 5%;
+    display: none;
+}
+
+
+.projectList {
+    width: 50%;
+    font-weight: 400;
+    letter-spacing: 0.8px;
+    font-weight: inherit;
+    line-height: 1;
+    margin-left: 1em;
+    text-indent: 0;
+}
+
+ h1 {
+    font-weight: inherit;
+    letter-spacing: inherit;
+}
+
+ p {
+    line-height: 1;
+    margin-left: 1em;
+    text-indent: 0;
+}
+
+.iMacContainer {
+    display: block;
+    position: sticky;
+    height: 100vh;
+    width: 50%;
+    margin-right: 1em;
+}
+
+.projectSelector {
+    list-style: none;
+}
+
+.projectSelector a {
+    color: var(--font-color);
+    text-decoration: none;
+}
+
+.projectSelectorItem {
+    line-height: 0em;
+    text-indent: 1em;
+    position: relative;
+    display: block;
+    border: 1px rgb(85, 85, 85) solid;
+    background-color: var(--background-color);
+    transition: 0.2s;
+    z-index: 9;
+}
+
+.projectRollup {
+    margin-left: 1em;
+    text-indent: 0;
+    padding-bottom: 1em;
+    max-height: 0px;
+    display: none;
+    transition: max-height 5s ease-in;
+}
+
+.activeRoller {
+    max-height: 100%;
+    display: block;
+}
+
+.projectRollupText {
+    line-height: normal;
+    margin-right: 1em;
+    font-weight: 100 !important;
+}
+
+.projectRollupText h4 {
+    font-weight: 100 !important;
+}
+
+.projectRollup button {
+    border-radius: 0;
+}
+
+.projectSelectorItem:hover {
+    transform: scale(1.1);
+}
+
+.projectSelectorItem:active {
+    background-color: rgb(85, 85, 85);
+    color: white;
+}
+
+.award {
+    box-shadow: 3px 0px 8px 0px #f5a1e8;
+    background-color: rgb(101, 65, 172);
+    padding: 0.2em;
+    border-radius: 3em;
+    display: inline-block;
+}

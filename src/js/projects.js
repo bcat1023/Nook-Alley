@@ -10,8 +10,8 @@ function projectShowcase(project) {
     // Select the filename from the source array with the project number
     fileName = source[project] 
     // Compose url's to find the filenames
-    webM = `/videos/webm/${fileName}.webm`
-    mp4 = `/videos/legacy/${fileName}.mp4`
+    webM = `/src/videos/webm/${fileName}.webm`
+    mp4 = `/src/videos/legacy/${fileName}.mp4`
     
     // Kinda weird leftover roller script
     var roller = document.getElementById(`roller${project}`);
